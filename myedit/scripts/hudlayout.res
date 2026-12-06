@@ -22,12 +22,16 @@
 		"pin_to_sibling"		"HudMatchStatus"
 		"pin_corner_to_sibling"		"6"
 		"pin_to_sibling_corner"		"4"				
+	}		
+	Hudmessage
+	{
+		"zpos" "10000"		
 	}	
 	HudWeaponAmmo
 	{
 		
-		"ypos_minmode" "rs1-9"
-		"xpos_minmode" "rs1-9"	
+	//	"ypos_minmode" "rs1-9"
+	//	"xpos_minmode" "rs1-9"	
 		"visible" "1"
 		"enabled" "1"
 		"xpos"			"c106"

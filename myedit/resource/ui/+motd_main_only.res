@@ -5913,7 +5913,7 @@ proportionaltoparent 1
                         "tall"                      "480"
                         "proportionaltoparent"      "1"		
 
-												 "0" {
+					 "0" {
                             "controlname"
                             "editablepanel"
                             "fieldname"                         "0"
@@ -6026,6 +6026,119 @@ proportionaltoparent 1
                            
                             }								
 				 	}
+					 "1" {
+                            "controlname"
+                            "editablepanel"
+                            "fieldname"                         "0"
+                            "xpos"                          "0"
+                          "ypos"                          "20"
+                            "wide"                           "f0"
+
+                            "tall"                           "480"
+
+
+                            "proportionaltoparent"                          "1"
+
+                      
+                            "win" {
+                                "controlname"                             "CExButton"
+                                "fieldname"                             "win"
+                                "xpos"                             "0"
+                                "ypos"                             "0"
+                                "wide"                             "f0"
+								"actionsignallevel" "9"
+                             "tall"                            "20"
+                                "proportionaltoparent"                            "1"
+								"actionsignallevel" "12"
+								"defaultfgcolor_override"					"FragPrimary100"
+												"defaultbgcolor_override"			"FragPrimary10"			
+				"depressedfgcolor_override" "FragNeutral100"
+                "depressedbgcolor_override" "FragNeutral100"    	
+                                "labeltext"                            "IDLE "
+								textAlignment center
+								 "font"                      "ItemFontAttribLarge"
+                               "command"   "engine map supertest"                        
+							     
+                                 
+                                
+                                "paintbackground"                             "1"
+                                "image_drawcolor"                               "255 160 48 0"
+                                "image_armedcolor"                             "255 160 48 5"
+                           
+                            }	
+                            "gamebanana" {
+                                "controlname"                             "CExButton"
+                                "fieldname"                             "gamebanana"
+                                "xpos"                             "rs1"
+                                "ypos"                             "0"
+                                "wide"                             "20"
+								"actionsignallevel" "9"
+                             "tall"                            "20"
+                                "proportionaltoparent"                            "1"
+								"actionsignallevel" "12"
+                                "labeltext"                            "ϭ"
+								textAlignment center
+								 "font"                      "itemfontnamesmall"
+                               "command"   "url https://gamebanana.com/mods/571547"                        
+							     
+                                 
+                                
+                                "paintbackground"                             "1"
+								"defaultfgcolor_override"					"FragPrimary100"
+				"defaultbgcolor_override"			"188 183 183 255"
+				"depressedfgcolor_override" "254 172 32 255"	
+					"depressedbgcolor_override" "214 70 40 255"	
+                           
+                            }		                         
+                            "wkshop" {
+                                "controlname"                             "CExButton"
+                                "fieldname"                             "wkshop"
+                                "xpos"                             "rs1-20"
+                                "ypos"                             "0"
+                                "wide"                             "20"
+								"actionsignallevel" "9"
+                             "tall"                            "20"
+                                "proportionaltoparent"                            "1"
+								"actionsignallevel" "12"
+                                "labeltext"                            "ϰ"
+								textAlignment center
+								 "font"                      "itemfontnamesmall"
+                               "command"   "url https://steamcommunity.com/sharedfiles/filedetails?id=3415171198"                        
+							     
+                                 
+                                
+                                "paintbackground"                             "1"
+								"defaultfgcolor_override"					"FragPrimary100"
+				"defaultbgcolor_override"			"188 183 183 255"
+				"depressedfgcolor_override" "254 172 32 255"	
+					"depressedbgcolor_override" "214 70 40 255"	
+                           
+                            }	
+                            "wkshop2" {
+                                "controlname"                             "CExButton"
+                                "fieldname"                             "wkshop2"
+                                "xpos"                             "0"
+                                "ypos"                             "0"
+                                "wide"                             "20"
+								"actionsignallevel" "9"
+                             "tall"                            "20"
+                                "proportionaltoparent"                            "1"
+								"actionsignallevel" "12"
+                                "labeltext"                            "ɧ"
+								textAlignment center
+								 "font"                      "itemfontnamesmall"
+                               "command"   "engine map workshop/3415171198"                        
+							     
+                                 
+                                
+                                "paintbackground"                             "1"
+								"defaultfgcolor_override"					"FragPrimary100"
+				"defaultbgcolor_override"			"188 183 183 255"
+				"depressedfgcolor_override" "254 172 32 255"	
+					"depressedbgcolor_override" "214 70 40 255"	
+                           
+                            }								
+				 	}					
 				 }
 				 
 				 }				 
