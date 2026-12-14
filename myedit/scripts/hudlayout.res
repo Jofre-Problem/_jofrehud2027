@@ -1,5 +1,23 @@
 "x"
 {
+	HudCloseCaption
+	{
+		"fieldName" "HudCloseCaption"
+		"visible"	"1"
+		"enabled"	"1"
+		"xpos"		"c-236"
+		"ypos"		"r250"
+		"ypos_minmode" "rs1"
+		wide "200"
+		"zpos"		"0"
+		"tall"		"100"
+		"BgAlpha"	"0"
+		"GrowTime"		"0.0"
+		"ItemHiddenTime"	"0.0"  // Nearly same as grow time so that the item doesn't start to show until growth is finished
+		"ItemFadeInTime"	"0.0"	// Once ItemHiddenTime is finished, takes this much longer to fade in
+		"ItemFadeOutTime"	"0.1"
+		"topoffset"		"1"
+	} 	
 	HudPlayerStatus // player health - class
 	{
 		"fieldName" "HudPlayerStatus"
