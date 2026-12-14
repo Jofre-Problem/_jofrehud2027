@@ -143,7 +143,7 @@
     }
     "CustomFontFiles"
     {
-        "30"
+        "fragicons"
         {
             "font"      "frag/fonts/Icons.ttf"
             "name"      "Icons"

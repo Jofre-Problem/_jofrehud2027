@@ -20,6 +20,6 @@
         "wide"      "f0"
         "tall"      "20"
         "fgcolor"   "FragNeutral100"
-        "font"      "FontMedium_12"
+        "font"      "ItemFontNameSmall"
     }
 }

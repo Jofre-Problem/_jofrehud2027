@@ -296,7 +296,7 @@
             "ControlName"               "CScrollableList"
             "fieldName"                 "ScrollingPanel"
             "xpos"                      "cs-0.5"
-            "ypos"                      "36"
+            "ypos"                      "20"
             "wide"                      "p0.5"
             "tall"                      "f52"
             "proportionaltoparent"      "1"
@@ -8017,7 +8017,7 @@
                 }		
                 "PostProcessing"
                 {
-                    "pin_to_sibling"            "Tracers"
+                    "pin_to_sibling"            "Water"
                     "pin_corner_to_sibling"     "PIN_TOPLEFT"
                     "pin_to_sibling_corner"     "PIN_BOTTOMLEFT"
                 }	

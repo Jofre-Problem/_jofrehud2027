@@ -22,7 +22,7 @@
             "wide"              "f0"
             "tall"              "f0"
             "labeltext"         ""
-
+            "font" "ItemFontNameSmall"
             "defaultbgcolor_override"       "FragCasual05"
             "armedbgcolor_override"         "FragCasual20"
 
@@ -54,7 +54,7 @@
             "wide"                  "f25"
             "tall"                  "20"
             "textinsetx"            "0"
-            "font"                  "FontMedium_12"
+            "font"                  "ItemFontNameSmall"
             "textalignment"         "west"
         }
 

@@ -27,7 +27,7 @@
 					{
 					"ControlName""ImagePanel"
 					"fieldName""LogoImage"
-					"xpos""rs1"
+					"xpos""rs1-10"
 					"ypos""rs1-36"
 					"wide""280"
 					"tall""o1"
@@ -349,5 +349,7 @@
 		"labelText"		"Credits to: JarateKing, Hypnotize, Peaches, Lead, FragSecondary100 Devil, Sgtjoe, etc"
 		"textAlignment"	"center"
 		"Command"		"vguicancel"
+		"enabled" "1"
+		"default" "1"
 	}
 }

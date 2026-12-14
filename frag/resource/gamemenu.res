@@ -87,7 +87,7 @@
     "Fragment"
     {
         "label"             "¨"
-        "command"           "url https://github.com/leadscales/fragmenthud"
+        "command"           "engine workshop" 
         "tooltip"           ""
     }
     "FavServer0"
