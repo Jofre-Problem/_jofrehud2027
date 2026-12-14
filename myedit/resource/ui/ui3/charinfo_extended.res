@@ -5,7 +5,7 @@
 		"ControlName"	"CCyclingAdContainerPanel"
 		fieldName "medicaontent1"
 			"xpos"			"120"
-			"ypos"			"45"
+			"ypos"			"20"
 			"zpos"			"2"		
 			"wide"			"400"//"p0.852" //260 wide
 			"tall"			"224"

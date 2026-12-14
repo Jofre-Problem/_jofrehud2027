@@ -34,10 +34,10 @@
     {
         "ControlName"                       "EditablePanel"
         "fieldName"                         "StrokeContainer"
-        "xpos"                              "cs-0.5"
+        "xpos"                              "cs-0.5+120"
         "ypos"                              "c-40"
         "zpos"                              "4"
-        "wide"                              "f20"
+        "wide"                              "p0.6"
         "tall"                              "1"
         "bgcolor_override"                  "0 255 0 0"
 
@@ -122,7 +122,7 @@
     {
         "ControlName"                       "EditablePanel"
         "fieldName"                         "MenuAnchor"
-        "xpos"                              "cs-0.5"
+        "xpos"                              "cs-0.5+120"
         "ypos"                              "c-40"
         "zpos"                              "4"
         "wide"                              "0"
