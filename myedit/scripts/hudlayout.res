@@ -1,5 +1,16 @@
 "x"
-{
+{	CDamageAccountPanel
+	{
+		"xpos"					"cs-0.5"
+		"ypos"					"c17+20"
+		"xpos_minmode" "80"
+		"ypos_minmode" "rs1-45"
+		"wide"					"70"
+		"tall"					"25"//"510"
+		"visible" 				"1"
+		"enabled" 				"1"
+		"alpha"	"100"
+	}
 	HudCloseCaption
 	{
 		"fieldName" "HudCloseCaption"
